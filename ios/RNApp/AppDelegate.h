@@ -3,4 +3,7 @@
 
 @interface AppDelegate : RCTAppDelegate
 
+- (void)scheduleSleepMonitoringTasks;
+- (void)stopSleepMonitoringTasks;
+
 @end

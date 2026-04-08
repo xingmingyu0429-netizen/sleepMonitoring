@@ -1,0 +1,11 @@
+﻿info JS server already running.
+npx : '"adb"' 不是内部或外部命令，也不是可运行的程序
+所在位置 行:1 字符: 1015
++ ... 5.0.1\bin'; npx react-native run-android --deviceId emulator-5554 2>& ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ('"adb"' 不是内部或外部命令，也不是可运行的程序:Strin 
+   g) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+或批处理文件。
+error No Android device or emulator connected.
